@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<audio controls autoplay loop>
+    <source src="SAD.mp3" type="audio/mpeg">
+</audio>
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>聯絡我們 - URBAN PLATE 城市餐桌</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 主選單開始 -->
+<nav>
+    <ul>
+        <li><a href="index.html">首頁</a></li>
+        <li><a href="about.html">關於我們</a></li>
+        <li><a href="concept.html">品牌定位</a></li>
+        <li><a href="menu.html">菜單介紹</a></li>
+        <li><a href="service.html">服務流程</a></li>
+        <li><a href="store.html">門市規劃</a></li>
+        <li><a href="hr.html">人力資源</a></li>
+        <li><a href="marketing.html">行銷策略</a></li>
+        <li><a href="experience.html">顧客體驗</a></li>
+        <li><a href="contact.html">聯絡我們</a></li>
+    </ul>
+</nav>
+<!-- 主選單結束 -->
+
+<!-- 聯絡我們內容開始 -->
+<div class="container">
+    <h1>聯絡我們</h1>
+    <p>我們歡迎您隨時聯繫我們，無論是對於餐點、服務的建議或是任何疑問，我們都會盡快回應。</p>
+
+    <h2>聯絡方式</h2>
+    <p>地址：台北市信義區光復南路 123 號</p>
+    <p>電話：02-1234-5678</p>
+    <p>電子郵件：contact@urbanplate.com</p>
+
+    <h2>在線表單</h2>
+    <form action="submit_form.php" method="POST">
+        <label for="name">姓名</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">電子郵件</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="message">訊息內容</label>
+        <textarea id="message" name="message" required></textarea>
+
+        <input type="submit" value="提交">
+    </form>
+</div>
+<!-- 聯絡我們內容結束 -->
+
+<!-- 頁尾 -->
+<footer>
+    <p>© 2025 URBAN PLATE 城市餐桌. 版權所有</p>
+</footer>
+
+</body>
+</html>
